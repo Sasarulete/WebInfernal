@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Web Infernal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🔥 Dark Web Infernal 🔥</h1>
+        <p class="subtitle">Bienvenido al abismo… presiona un botón bajo tu propio riesgo 😈</p>
+
+        <div class="buttons">
+            <button onclick="openPopup('⚡ Isaac ha sido DESHOMOSEXUALIZADO ⚡')">
+                ❌ Deshomosexualizar a Isaac
+            </button>
+
+            <button onclick="openPopup('🚫 ERROR: El nivel de sopería de Pepe es demasiado poderoso para revertirse 🚫')">
+                ❗ Deshomosexualizar a Pepe
+            </button>
+
+            <button onclick="openPopup('❤️‍🔥 No se puede romper el amor verdadero ❤️‍🔥')">
+                💔 Deshacer a Paul y Shantal
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>⚠️ Zona Prohibida ⚠️</h2>
+            <p>Aquí no hay luz… solo decisiones cuestionables y energía oscura.  
+            Presiona un botón si te atreves 🔥😈</p>
+        </div>
+    </div>
+
+    <!-- Popup -->
+    <div id="popup" class="popup-hidden">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">×</span>
+            <p id="popup-message"></p>
+        </div>
+    </div>
+
+    <script>
+        function openPopup(message) {
+            document.getElementById("popup-message").textContent = message;
+            document.getElementById("popup").classList.remove("popup-hidden");
+        }
+
+        function closePopup() {
+            document.getElementById("popup").classList.add("popup-hidden");
+        }
+    </script>
+
+</body>
+</html>
